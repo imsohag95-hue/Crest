@@ -1,0 +1,8 @@
+{
+  "name": "CrestVector — Layered School Emblem Studio",
+  "description": "Layer-by-layer editable vector SVG logo recreation, print prepress customization, and high-resolution print mockup studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
